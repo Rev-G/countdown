@@ -29,28 +29,28 @@ const fullnames = [
 ];
 
 const prefixes = [
-    "The ridiculous",
-    "The disturbing",
-    "The nasty",
-    "The moody",
-    "The dishonest",
-    "The selfish",
-    "The awkward",
-    "The greedy",
-    "The dumpy",
-    "The weird"
+    "The Ridiculous",
+    "The Disturbing",
+    "The Nasty",
+    "The Moody",
+    "The Dishonest",
+    "The Selfish",
+    "The Awkward",
+    "The Greedy",
+    "The Dumpy",
+    "The Weird"
 ];
 
 const oranges = [
-    "orange",
-    "pumpkin",
-    "apricot",
-    "cantaloupe",
-    "carrot",
-    "traffic-cone",
-    "tangerine",
-    "cheeto",
-    "cheese-puff"
+    "Orange",
+    "Pumpkin",
+    "Apricot",
+    "Cantaloupe",
+    "Carrot",
+    "Traffic-Cone",
+    "Tangerine",
+    "Cheeto",
+    "Cheese-Puff"
 ];
 
 function getRandom(arr) {
